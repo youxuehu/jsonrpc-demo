@@ -1,0 +1,5 @@
+pip install jsonrpcserver
+pip install jsonschema
+pip install --upgrade jsonrpcserver
+pip show jsonrpcserver
+pip install protobuf
